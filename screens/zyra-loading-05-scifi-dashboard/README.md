@@ -4,9 +4,9 @@
   <img src="https://img.shields.io/badge/Author-Zyra%20Store-5865F2?style=for-the-badge" alt="Author" />
 </p>
 
-# 🌌 Zyra Loading Screen 7 - Constellation HUD Edition
+# 🖥️ Zyra Loading Screen 5 - Tech Dashboard Edition
 
-Welcome to **Zyra-Loading-Screen-7**, a sci-fi constellation loading screen resource by **Zyra Store**. Features a constellation starfield particle network connected by glowing neon lines and holographic HUD overlays.
+Welcome to **zyra-loading-05-scifi-dashboard**, a futuristic FiveM loading screen resource by **Zyra Store**. Designed as a high-tech Cyber HUD Dashboard with Orbitron typography and system diagnostic widgets.
 
 ---
 
@@ -20,39 +20,40 @@ Welcome to **Zyra-Loading-Screen-7**, a sci-fi constellation loading screen reso
 
 ## 🛠️ Key Features
 
-- **Constellation Canvas Backdrop:** Interactive HTML5 particle starfield interconnected by glowing neon nodes.
-- **Holographic HUD Overlays:** Futuristic cyber grid lines, corner brackets, and glowing neon status indicators.
-- **Live Audio Streaming:** Music playback controller with visual audio stream indicators.
-- **Real-Time Download Tracking:** Animated glowing progress bar tracking FiveM asset downloads.
+- **Sci-Fi Tech Dashboard UI:** Cybernetic HUD layout filled with system diagnostic widgets and telemetry metrics.
+- **Orbitron & Inter Fonts:** Futuristic sci-fi headings with clean technical body text.
+- **Live System Changelog Widget:** Real-time display for patch notes, server version updates, and dev notes.
+- **Cyber Audio Controller:** Futuristic music player interface with track progress and audio toggles.
+- **Real-Time Data Progress:** Terminal-inspired loading bar tracking FiveM client file downloads.
 
 ---
 
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Copy `Zyra-Loading-Screen-7` into your server's `resources` directory:
-   `resources/[zyra]/Zyra-Loading-Screen-7`
+   Place `zyra-loading-05-scifi-dashboard` in your server's `resources` directory:
+   `resources/[zyra]/zyra-loading-05-scifi-dashboard`
 
 2. **Configure `server.cfg`:**
    Add to your `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-7
+   ensure zyra-loading-05-scifi-dashboard
    ```
 
 3. **Restart Server:**
-   Save `server.cfg` and restart the server or execute:
+   Save changes and restart FiveM server or run:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-7
+   ensure zyra-loading-05-scifi-dashboard
    ```
 
 ---
 
 ## ⚙️ Configuration Guide (`config.js`)
 
-- **Hologram Titles:** Edit server name and holographic welcome text.
-- **Particle Dynamics:** Adjust particle density and connection color parameters if desired.
-- **Audio Tracks:** Add `.mp3` links and set volume level.
+- **Widget Branding:** Set server title, widget identifiers, and claim statement.
+- **Changelog Data:** Customize version numbers, patch notes, and release logs.
+- **Music Playlist:** Insert direct `.mp3` track URLs and set initial volume.
 
 ---
 

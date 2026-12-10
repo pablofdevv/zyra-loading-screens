@@ -6,7 +6,7 @@
 
 # ⚡ Zyra Loading Screen 1 - Cyberpunk / Synthwave Edition
 
-Welcome to **Zyra-Loading-Screen-1**, a high-impact FiveM loading screen resource by **Zyra Store**. Featuring a dark split-screen Cyberpunk/Synthwave layout with neon glowing accents, interactive canvas particles, and a fully custom audio player for FiveM roleplay servers.
+Welcome to **zyra-loading-01-cyberpunk-synthwave**, a high-impact FiveM loading screen resource by **Zyra Store**. Featuring a dark split-screen Cyberpunk/Synthwave layout with neon glowing accents, interactive canvas particles, and a fully custom audio player for FiveM roleplay servers.
 
 ---
 
@@ -32,20 +32,20 @@ Welcome to **Zyra-Loading-Screen-1**, a high-impact FiveM loading screen resourc
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Place the `Zyra-Loading-Screen-1` folder into your FiveM server's `resources` directory:
-   `resources/[zyra]/Zyra-Loading-Screen-1`
+   Place the `zyra-loading-01-cyberpunk-synthwave` folder into your FiveM server's `resources` directory:
+   `resources/[zyra]/zyra-loading-01-cyberpunk-synthwave`
 
 2. **Configure `server.cfg`:**
    Add the following line to your `server.cfg` file:
    ```cfg
-   ensure Zyra-Loading-Screen-1
+   ensure zyra-loading-01-cyberpunk-synthwave
    ```
 
 3. **Start / Restart Server:**
    Save `server.cfg` and restart your server, or run the following commands in the server console:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-1
+   ensure zyra-loading-01-cyberpunk-synthwave
    ```
 
 ---

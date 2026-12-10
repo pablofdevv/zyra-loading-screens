@@ -4,9 +4,9 @@
   <img src="https://img.shields.io/badge/Author-Zyra%20Store-5865F2?style=for-the-badge" alt="Author" />
 </p>
 
-# 🚀 Zyra Loading Screen 9 - Hyperspace Portal Edition
+# 💧 Zyra Loading Screen 8 - Liquid Metal Edition
 
-Welcome to **Zyra-Loading-Screen-9**, an immersive Cyberpunk loading screen resource by **Zyra Store**. Features a 3D warp speed particle hyperspace tunnel background effect for FiveM roleplay servers.
+Welcome to **zyra-loading-08-liquid-metal**, an organic fluid loading screen resource by **Zyra Store**. Built with fluid chrome liquid metal blob background animations and Swiss minimalist layout aesthetics.
 
 ---
 
@@ -20,39 +20,39 @@ Welcome to **Zyra-Loading-Screen-9**, an immersive Cyberpunk loading screen reso
 
 ## 🛠️ Key Features
 
-- **Hyperspace Particle Tunnel:** Interactive 3D canvas animation simulating a warp-speed space tunnel transition.
-- **Cyberpunk Futuristic Aesthetics:** Neon glow highlights, sleek dark overlays, and interactive NUI elements.
-- **Live Audio Controller:** Playlist music player with volume bar, mute control, and track info.
-- **Server News & Rules Drawer:** Interactive cards displaying community updates, server rules, and social media links.
+- **Liquid Metal Blob Canvas:** Animated organic mercury fluid background with metallic gradient motion.
+- **Swiss Minimalist Layout:** High-contrast minimalist typography with modern layout structure.
+- **NUI Audio Controller:** Integrated music playlist with audio visualizer and volume slider.
+- **Floating Glass Cards:** Translucent modular panels for community announcements, server rules, and social links.
 
 ---
 
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Copy `Zyra-Loading-Screen-9` to your server's `resources` directory:
-   `resources/[zyra]/Zyra-Loading-Screen-9`
+   Place the `zyra-loading-08-liquid-metal` folder in your `resources` directory:
+   `resources/[zyra]/zyra-loading-08-liquid-metal`
 
 2. **Update `server.cfg`:**
-   Add this line to `server.cfg`:
+   Add to `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-9
+   ensure zyra-loading-08-liquid-metal
    ```
 
 3. **Restart Server:**
-   Save `server.cfg` and restart FiveM server or run:
+   Save `server.cfg` and restart server or run:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-9
+   ensure zyra-loading-08-liquid-metal
    ```
 
 ---
 
 ## ⚙️ Configuration Guide (`config.js`)
 
-- **Community Branding:** Customize server title, claim slogan, and logo URL.
-- **Playlist Setup:** Configure custom MP3 URLs and song metadata.
-- **Social & Discord:** Insert your community Discord link and store URL.
+- **Server Branding:** Set server title, slogan, and header text.
+- **Audio Playlist:** Add direct `.mp3` tracks, artist names, and default volume.
+- **Social Media:** Set Discord link, Tebex webstore, and community platforms.
 
 ---
 

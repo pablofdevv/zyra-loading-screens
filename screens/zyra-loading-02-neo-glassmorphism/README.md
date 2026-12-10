@@ -6,7 +6,7 @@
 
 # ❄️ Zyra Loading Screen 2 - Neo-Glassmorphism Edition
 
-Welcome to **Zyra-Loading-Screen-2**, a premium FiveM loading screen resource by **Zyra Store**. Built with an ultra-clean Neo-Glassmorphism aesthetic using frosted semi-transparent glass cards, modern typography, and smooth NUI progress tracking.
+Welcome to **zyra-loading-02-neo-glassmorphism**, a premium FiveM loading screen resource by **Zyra Store**. Built with an ultra-clean Neo-Glassmorphism aesthetic using frosted semi-transparent glass cards, modern typography, and smooth NUI progress tracking.
 
 ---
 
@@ -32,20 +32,20 @@ Welcome to **Zyra-Loading-Screen-2**, a premium FiveM loading screen resource by
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Move the `Zyra-Loading-Screen-2` folder into your FiveM server's `resources` directory:
-   `resources/[zyra]/Zyra-Loading-Screen-2`
+   Move the `zyra-loading-02-neo-glassmorphism` folder into your FiveM server's `resources` directory:
+   `resources/[zyra]/zyra-loading-02-neo-glassmorphism`
 
 2. **Update `server.cfg`:**
    Add the start line to your `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-2
+   ensure zyra-loading-02-neo-glassmorphism
    ```
 
 3. **Launch Resource:**
    Save changes and restart your server or execute in your server console:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-2
+   ensure zyra-loading-02-neo-glassmorphism
    ```
 
 ---

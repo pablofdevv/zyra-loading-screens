@@ -6,7 +6,7 @@
 
 # 📰 Zyra Loading Screen 6 - Editorial Split-Screen Edition
 
-Welcome to **Zyra-Loading-Screen-6**, a dynamic split-screen loading screen resource by **Zyra Store**. Styled like an urban sport magazine with bold italic Montserrat typography and side-by-side media showcase.
+Welcome to **zyra-loading-06-editorial-split**, a dynamic split-screen loading screen resource by **Zyra Store**. Styled like an urban sport magazine with bold italic Montserrat typography and side-by-side media showcase.
 
 ---
 
@@ -30,20 +30,20 @@ Welcome to **Zyra-Loading-Screen-6**, a dynamic split-screen loading screen reso
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Place `Zyra-Loading-Screen-6` inside your `resources` folder:
-   `resources/[zyra]/Zyra-Loading-Screen-6`
+   Place `zyra-loading-06-editorial-split` inside your `resources` folder:
+   `resources/[zyra]/zyra-loading-06-editorial-split`
 
 2. **Add to `server.cfg`:**
    Insert the following line in `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-6
+   ensure zyra-loading-06-editorial-split
    ```
 
 3. **Launch Resource:**
    Restart your FiveM server or run:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-6
+   ensure zyra-loading-06-editorial-split
    ```
 
 ---

@@ -6,7 +6,7 @@
 
 # 📜 Zyra Loading Screen 4 - Cinematic Editorial Edition
 
-Welcome to **Zyra-Loading-Screen-4**, an exclusive FiveM loading screen resource by **Zyra Store**. Crafted with a luxury magazine editorial layout featuring Playfair Display serif titles and Inter sans-serif body typography.
+Welcome to **zyra-loading-04-luxury-editorial**, an exclusive FiveM loading screen resource by **Zyra Store**. Crafted with a luxury magazine editorial layout featuring Playfair Display serif titles and Inter sans-serif body typography.
 
 ---
 
@@ -31,20 +31,20 @@ Welcome to **Zyra-Loading-Screen-4**, an exclusive FiveM loading screen resource
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Copy the `Zyra-Loading-Screen-4` directory to your FiveM `resources` folder:
-   `resources/[zyra]/Zyra-Loading-Screen-4`
+   Copy the `zyra-loading-04-luxury-editorial` directory to your FiveM `resources` folder:
+   `resources/[zyra]/zyra-loading-04-luxury-editorial`
 
 2. **Update `server.cfg`:**
    Add the following line to `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-4
+   ensure zyra-loading-04-luxury-editorial
    ```
 
 3. **Start the Resource:**
    Restart your server or execute in console:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-4
+   ensure zyra-loading-04-luxury-editorial
    ```
 
 ---

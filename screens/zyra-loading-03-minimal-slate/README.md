@@ -6,7 +6,7 @@
 
 # ✨ Zyra Loading Screen 3 - Minimalist Dark Edition
 
-Welcome to **Zyra-Loading-Screen-3**, a refined FiveM loading screen resource by **Zyra Store**. Designed with a sleek dark slate color palette and elegant Google Fonts Outfit typography for high-end roleplay servers.
+Welcome to **zyra-loading-03-minimal-slate**, a refined FiveM loading screen resource by **Zyra Store**. Designed with a sleek dark slate color palette and elegant Google Fonts Outfit typography for high-end roleplay servers.
 
 ---
 
@@ -31,20 +31,20 @@ Welcome to **Zyra-Loading-Screen-3**, a refined FiveM loading screen resource by
 ## 📦 Installation Instructions
 
 1. **Copy the Resource:**
-   Place the `Zyra-Loading-Screen-3` folder inside your server's `resources` directory:
-   `resources/[zyra]/Zyra-Loading-Screen-3`
+   Place the `zyra-loading-03-minimal-slate` folder inside your server's `resources` directory:
+   `resources/[zyra]/zyra-loading-03-minimal-slate`
 
 2. **Update `server.cfg`:**
    Add this line to your `server.cfg`:
    ```cfg
-   ensure Zyra-Loading-Screen-3
+   ensure zyra-loading-03-minimal-slate
    ```
 
 3. **Restart Server:**
    Save `server.cfg` and restart your server or run:
    ```cmd
    refresh
-   ensure Zyra-Loading-Screen-3
+   ensure zyra-loading-03-minimal-slate
    ```
 
 ---
